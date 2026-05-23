@@ -1,29 +1,29 @@
 # FrostFacory
 
-Unity third-person demo project with exploration, interaction, combat, inventory, and frost-themed ability prototypes.
+这是一个 Unity 第三人称小 demo，包含探索、交互、战斗、背包，以及冰霜主题能力相关的原型内容。
 
-## Project Info
+## 项目信息
 
-- Unity version: 2022.3.62f2
-- Render pipeline: Universal Render Pipeline 14.0.12
-- Input: Unity Input System 1.14.0
-- Main scene: `Assets/Scenes/SampleScene.unity`
+- Unity 版本：2022.3.62f2
+- 渲染管线：Universal Render Pipeline 14.0.12
+- 输入系统：Unity Input System 1.14.0
+- 主场景：`Assets/Scenes/SampleScene.unity`
 
-## Repository Contents
+## 目录说明
 
-- `Assets/` - Game scripts, scenes, prefabs, art assets, and imported packages.
-- `Packages/` - Unity package manifest and lock file.
-- `ProjectSettings/` - Unity project configuration.
+- `Assets/`：游戏脚本、场景、预制体、美术资源和导入的资源包。
+- `Packages/`：Unity 包依赖清单和锁定文件。
+- `ProjectSettings/`：Unity 项目配置。
 
-Generated Unity folders such as `Library/`, `Temp/`, `Logs/`, and `UserSettings/` are intentionally ignored.
+`Library/`、`Temp/`、`Logs/`、`UserSettings/` 等 Unity 自动生成目录已通过 `.gitignore` 排除，不会提交到仓库。
 
-## Open The Project
+## 打开项目
 
-1. Install Unity `2022.3.62f2` or a compatible Unity 2022.3 LTS editor.
-2. Open this repository folder with Unity Hub.
-3. Let Unity restore packages from `Packages/manifest.json`.
-4. Open `Assets/Scenes/SampleScene.unity` and press Play.
+1. 安装 Unity `2022.3.62f2`，或兼容的 Unity 2022.3 LTS 编辑器。
+2. 使用 Unity Hub 打开本仓库目录。
+3. 等待 Unity 根据 `Packages/manifest.json` 自动恢复依赖包。
+4. 打开 `Assets/Scenes/SampleScene.unity`，点击 Play 运行。
 
-## Notes
+## 备注
 
-This is a small prototype/demo project. Some imported assets and sample scenes are kept in the repository because Unity requires their `.meta` files and asset references to stay consistent.
+这是一个原型/demo 项目。仓库中保留了部分导入资源和示例场景，因为 Unity 需要对应的 `.meta` 文件来维持资源引用关系。
