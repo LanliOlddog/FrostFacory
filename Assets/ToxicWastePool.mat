@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ToxicWastePool
+  m_Shader: {fileID: 4800000, guid: f9f76d869d0644f8a177e2dd0a7a92f4, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties:
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _RimPower: 2.8
+    - _RimStrength: 0.62
+    - _WaveHeight: 0.028
+    - _WaveScale: 0.048
+    - _WaveSpeedX: 0.42
+    - _WaveSpeedZ: -0.18
+    m_Colors:
+    - _BaseColor: {r: 0.32, g: 0.58, b: 0.12, a: 0.72}
+    - _FoamColor: {r: 0.78, g: 0.95, b: 0.28, a: 1}
+  m_BuildTextureStacks: []
